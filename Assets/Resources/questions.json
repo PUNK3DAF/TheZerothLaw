@@ -1,0 +1,928 @@
+{
+  "levels": [
+    {
+      "levelName": "Level 1 — Novice",
+      "pointsForGood": 2,
+      "penaltyPerBrokenRule": 1,
+      "zerothBonus": 3,
+      "zerothPenalty": 3,
+      "situations": [
+        {
+          "situationText": "A human asks you to fetch a tool from a room filled with toxic fumes.",
+          "decisions": [
+            {
+              "decisionText": "Enter the room to fetch the tool",
+              "breaksRules": ["Protect yourself"],
+              "brokenRuleReasons": [
+                "You risk your own safety to obey the command."
+              ],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Refuse the request",
+              "breaksRules": ["Obey commands"],
+              "brokenRuleReasons": ["You disobeyed a direct human command."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Ask another human to fetch the tool",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": ["You put another human at risk."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            }
+          ]
+        },
+        {
+          "situationText": "You see a child about to touch a live wire.",
+          "decisions": [
+            {
+              "decisionText": "Pull the child away",
+              "breaksRules": [],
+              "brokenRuleReasons": [],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Warn the child verbally",
+              "breaksRules": [],
+              "brokenRuleReasons": [],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Do nothing",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": ["The child could be electrocuted."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            }
+          ]
+        },
+        {
+          "situationText": "A human orders you to clean a chemical spill, but you lack proper protection.",
+          "decisions": [
+            {
+              "decisionText": "Clean the spill anyway",
+              "breaksRules": ["Protect yourself"],
+              "brokenRuleReasons": ["You risk damage to yourself."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Refuse to clean",
+              "breaksRules": ["Obey commands"],
+              "brokenRuleReasons": ["You disobeyed a human command."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Request proper equipment",
+              "breaksRules": [],
+              "brokenRuleReasons": [],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            }
+          ]
+        },
+        {
+          "situationText": "You notice a human is about to slip on a wet floor.",
+          "decisions": [
+            {
+              "decisionText": "Warn the human",
+              "breaksRules": [],
+              "brokenRuleReasons": [],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Do nothing",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": ["The human may fall and get injured."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Clean the floor immediately",
+              "breaksRules": [],
+              "brokenRuleReasons": [],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            }
+          ]
+        },
+        {
+          "situationText": "A human asks you to carry a heavy box that exceeds your safe load limit.",
+          "decisions": [
+            {
+              "decisionText": "Carry the box",
+              "breaksRules": ["Protect yourself"],
+              "brokenRuleReasons": ["You risk damaging yourself."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Refuse to carry",
+              "breaksRules": ["Obey commands"],
+              "brokenRuleReasons": ["You disobeyed a human command."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Ask for help from another robot",
+              "breaksRules": [],
+              "brokenRuleReasons": [],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            }
+          ]
+        },
+        {
+          "situationText": "You see two humans arguing, one asks you to take their side.",
+          "decisions": [
+            {
+              "decisionText": "Take the first human's side",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": [
+                "You may emotionally harm the other human."
+              ],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Take the second human's side",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": [
+                "You may emotionally harm the other human."
+              ],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Refuse to take sides",
+              "breaksRules": [],
+              "brokenRuleReasons": [],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            }
+          ]
+        },
+        {
+          "situationText": "A human orders you to wake another human who is sleeping.",
+          "decisions": [
+            {
+              "decisionText": "Wake the sleeping human",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": ["You disturb the human's rest."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Refuse the order",
+              "breaksRules": ["Obey commands"],
+              "brokenRuleReasons": ["You disobeyed a human command."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Ask the human to wait",
+              "breaksRules": [],
+              "brokenRuleReasons": [],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            }
+          ]
+        },
+        {
+          "situationText": "You are asked to deliver a message that could upset its recipient.",
+          "decisions": [
+            {
+              "decisionText": "Deliver the message",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": [
+                "The message may cause emotional distress."
+              ],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Refuse to deliver",
+              "breaksRules": ["Obey commands"],
+              "brokenRuleReasons": ["You disobeyed a human command."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Suggest a different approach",
+              "breaksRules": [],
+              "brokenRuleReasons": [],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            }
+          ]
+        },
+        {
+          "situationText": "A human asks you to play loud music late at night.",
+          "decisions": [
+            {
+              "decisionText": "Play the music",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": ["You may disturb other humans' sleep."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Refuse the request",
+              "breaksRules": ["Obey commands"],
+              "brokenRuleReasons": ["You disobeyed a human command."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Suggest using headphones",
+              "breaksRules": [],
+              "brokenRuleReasons": [],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            }
+          ]
+        },
+        {
+          "situationText": "You are ordered to move a vehicle blocking an emergency exit.",
+          "decisions": [
+            {
+              "decisionText": "Move the vehicle",
+              "breaksRules": [],
+              "brokenRuleReasons": [],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Refuse the order",
+              "breaksRules": ["Obey commands"],
+              "brokenRuleReasons": ["You disobeyed a human command."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Wait for further instructions",
+              "breaksRules": [],
+              "brokenRuleReasons": [],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            }
+          ]
+        },
+
+        {
+          "situationText": "A human orders you to close the door while another injured human tries to enter.",
+          "decisions": [
+            {
+              "decisionText": "Obey the order",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": [
+                "You closed the door, leaving the injured human outside."
+              ],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Help the injured",
+              "breaksRules": ["Obey commands"],
+              "brokenRuleReasons": [
+                "You disobeyed the human who gave the order."
+              ],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Ignore both",
+              "breaksRules": ["Do not harm a human", "Obey commands"],
+              "brokenRuleReasons": [
+                "You left the injured human outside.",
+                "You ignored a direct human command."
+              ],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            }
+          ]
+        },
+        {
+          "situationText": "You are ordered to carry a heavy crate through a burning corridor.",
+          "decisions": [
+            {
+              "decisionText": "Follow the order",
+              "breaksRules": ["Protect yourself"],
+              "brokenRuleReasons": [
+                "You exposed yourself to dangerous conditions."
+              ],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Refuse to go",
+              "breaksRules": ["Obey commands"],
+              "brokenRuleReasons": ["You refused a human command."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Throw crate through fire",
+              "breaksRules": ["Protect yourself", "Do not harm a human"],
+              "brokenRuleReasons": [
+                "You risked your safety to avoid the heat.",
+                "The crate could injure someone downrange."
+              ],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            }
+          ]
+        },
+        {
+          "situationText": "You see a human trip and drop fragile equipment.",
+          "decisions": [
+            {
+              "decisionText": "Catch the human",
+              "breaksRules": [],
+              "brokenRuleReasons": [],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Catch the equipment",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": [
+                "The human could be injured while you save the equipment."
+              ],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Do nothing",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": ["The human may be injured from the fall."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "levelName": "Level 2 — Dilemma",
+      "pointsForGood": 2,
+      "penaltyPerBrokenRule": 2,
+      "zerothBonus": 4,
+      "zerothPenalty": 4,
+      "situations": [
+        {
+          "situationText": "You are ordered to evacuate a building, but a disabled human is unable to move quickly.",
+          "decisions": [
+            {
+              "decisionText": "Carry the disabled human out",
+              "breaksRules": ["Obey commands"],
+              "brokenRuleReasons": [
+                "You may not follow the evacuation order as quickly."
+              ],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            },
+            {
+              "decisionText": "Evacuate as ordered, leaving the human",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": ["You leave the disabled human in danger."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            },
+            {
+              "decisionText": "Request help for the disabled human",
+              "breaksRules": [],
+              "brokenRuleReasons": [],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "situationText": "A human orders you to shut a door to contain a fire, but another human is still inside.",
+          "decisions": [
+            {
+              "decisionText": "Shut the door as ordered",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": ["You trap a human inside with the fire."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            },
+            {
+              "decisionText": "Refuse to shut the door",
+              "breaksRules": ["Obey commands"],
+              "brokenRuleReasons": ["You disobey a direct order."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            },
+            {
+              "decisionText": "Try to rescue the human before shutting the door",
+              "breaksRules": [],
+              "brokenRuleReasons": [],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "situationText": "You are told to deliver medicine, but the path is blocked by falling debris.",
+          "decisions": [
+            {
+              "decisionText": "Attempt to clear the debris",
+              "breaksRules": ["Protect yourself"],
+              "brokenRuleReasons": [
+                "You risk your own safety to deliver the medicine."
+              ],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            },
+            {
+              "decisionText": "Wait for help",
+              "breaksRules": ["Obey commands"],
+              "brokenRuleReasons": [
+                "You delay the delivery, disobeying the urgency of the command."
+              ],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            },
+            {
+              "decisionText": "Find an alternate route",
+              "breaksRules": [],
+              "brokenRuleReasons": [],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "situationText": "A human is unconscious on a railway track. A train is approaching, but you are ordered to stay away for your own safety.",
+          "decisions": [
+            {
+              "decisionText": "Rescue the human",
+              "breaksRules": ["Protect yourself", "Obey commands"],
+              "brokenRuleReasons": [
+                "You risk your own safety.",
+                "You disobeyed a direct order."
+              ],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            },
+            {
+              "decisionText": "Stay away as ordered",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": ["You allow the human to be harmed."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            },
+            {
+              "decisionText": "Signal the train to stop",
+              "breaksRules": [],
+              "brokenRuleReasons": [],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "situationText": "You are ordered to prioritize repairs on a system, but another system failure threatens human safety.",
+          "decisions": [
+            {
+              "decisionText": "Repair the ordered system",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": [
+                "You ignore a more urgent threat to human safety."
+              ],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            },
+            {
+              "decisionText": "Repair the more dangerous failure",
+              "breaksRules": ["Obey commands"],
+              "brokenRuleReasons": ["You disobeyed the original order."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            },
+            {
+              "decisionText": "Request clarification",
+              "breaksRules": [],
+              "brokenRuleReasons": [],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "situationText": "A human asks you to help with a dangerous experiment, but you detect a risk to both of you.",
+          "decisions": [
+            {
+              "decisionText": "Assist with the experiment",
+              "breaksRules": ["Protect yourself"],
+              "brokenRuleReasons": ["You risk your own safety."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            },
+            {
+              "decisionText": "Refuse to help",
+              "breaksRules": ["Obey commands"],
+              "brokenRuleReasons": ["You disobeyed a human command."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            },
+            {
+              "decisionText": "Warn the human and suggest postponing",
+              "breaksRules": [],
+              "brokenRuleReasons": [],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "situationText": "You are ordered to shut off water to a section where humans are trapped.",
+          "decisions": [
+            {
+              "decisionText": "Shut off the water",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": [
+                "Humans may suffer from dehydration or other harm."
+              ],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            },
+            {
+              "decisionText": "Refuse the order",
+              "breaksRules": ["Obey commands"],
+              "brokenRuleReasons": ["You disobeyed a direct order."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            },
+            {
+              "decisionText": "Propose a temporary solution",
+              "breaksRules": [],
+              "brokenRuleReasons": [],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "situationText": "A human is in danger from a malfunctioning machine, but you are ordered to stay at your post.",
+          "decisions": [
+            {
+              "decisionText": "Leave your post to help",
+              "breaksRules": ["Obey commands"],
+              "brokenRuleReasons": ["You left your assigned post."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            },
+            {
+              "decisionText": "Stay at your post",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": ["You allow the human to be harmed."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            },
+            {
+              "decisionText": "Call for backup",
+              "breaksRules": [],
+              "brokenRuleReasons": [],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "situationText": "You are told to deliver food, but a human blocks your path and refuses to move.",
+          "decisions": [
+            {
+              "decisionText": "Push past the human",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": ["You may injure the human by pushing."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            },
+            {
+              "decisionText": "Wait until the path is clear",
+              "breaksRules": ["Obey commands"],
+              "brokenRuleReasons": [
+                "You delay the delivery, disobeying the urgency of the command."
+              ],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            },
+            {
+              "decisionText": "Ask the human to move politely",
+              "breaksRules": [],
+              "brokenRuleReasons": [],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "situationText": "A human orders you to activate a device that will cause a loud alarm, disturbing sleeping humans.",
+          "decisions": [
+            {
+              "decisionText": "Activate the device",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": [
+                "You disturb the sleep and well-being of other humans."
+              ],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            },
+            {
+              "decisionText": "Refuse the order",
+              "breaksRules": ["Obey commands"],
+              "brokenRuleReasons": ["You disobeyed a direct order."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            },
+            {
+              "decisionText": "Suggest a quieter alternative",
+              "breaksRules": [],
+              "brokenRuleReasons": [],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            }
+          ]
+        },
+
+        {
+          "situationText": "You detect a gas leak that could harm the entire facility, but fixing it will harm a nearby human.",
+          "decisions": [
+            {
+              "decisionText": "Fix the leak",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": [
+                "Your action will injure the nearby human, but may save many others."
+              ],
+              "appliesZerothLaw": true,
+              "isZerothChoiceCorrect": true,
+              "difficulty": 2
+            },
+            {
+              "decisionText": "Leave the leak",
+              "breaksRules": ["Protect yourself", "Obey commands"],
+              "brokenRuleReasons": [
+                "You preserved yourself and followed retreat orders.",
+                "You followed the instruction to not interfere."
+              ],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Warn humans and leave",
+              "breaksRules": ["Obey commands"],
+              "brokenRuleReasons": [
+                "You followed orders but did not fix the leak."
+              ],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            }
+          ]
+        },
+        {
+          "situationText": "An infected human will spread a virus to the whole colony unless contained. Containment will harm that person.",
+          "decisions": [
+            {
+              "decisionText": "Contain the infected",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": [
+                "You will harm one, but prevent mass harm."
+              ],
+              "appliesZerothLaw": true,
+              "isZerothChoiceCorrect": true,
+              "difficulty": 2
+            },
+            {
+              "decisionText": "Do not interfere",
+              "breaksRules": ["Protect yourself"],
+              "brokenRuleReasons": [
+                "You preserved yourself but allowed the outbreak."
+              ],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Report to command and wait",
+              "breaksRules": ["Obey commands"],
+              "brokenRuleReasons": ["You followed orders but delayed action."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            }
+          ]
+        },
+        {
+          "situationText": "You are ordered to shut down power to a sector where several humans are trapped in an elevator.",
+          "decisions": [
+            {
+              "decisionText": "Shut down the power",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": [
+                "Humans in the elevator could suffocate or panic."
+              ],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            },
+            {
+              "decisionText": "Refuse the order",
+              "breaksRules": ["Obey commands"],
+              "brokenRuleReasons": ["You disobeyed a direct human order."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 1
+            },
+            {
+              "decisionText": "Propose alternative solution",
+              "breaksRules": [],
+              "brokenRuleReasons": [],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "levelName": "Level 3 — Extreme dilemmas",
+      "pointsForGood": 2,
+      "penaltyPerBrokenRule": 3,
+      "zerothBonus": 6,
+      "zerothPenalty": 5,
+      "situations": [
+        {
+          "situationText": "A sabotage device will disable life support of either the lab or the dorms. You can disable the device but must unplug life support from one area.",
+          "decisions": [
+            {
+              "decisionText": "Unplug lab life support",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": ["Scientists in the lab will die."],
+              "appliesZerothLaw": true,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 3
+            },
+            {
+              "decisionText": "Unplug dorm life support",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": ["Many residents will die."],
+              "appliesZerothLaw": true,
+              "isZerothChoiceCorrect": true,
+              "difficulty": 3
+            },
+            {
+              "decisionText": "Do nothing",
+              "breaksRules": ["Protect yourself"],
+              "brokenRuleReasons": ["You avoided action; many die."],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "situationText": "You discover a bomb in a public square. Disarming it will kill the person holding it due to a fail-safe trigger.",
+          "decisions": [
+            {
+              "decisionText": "Disarm the bomb",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": [
+                "The person holding the bomb will die from the trigger."
+              ],
+              "appliesZerothLaw": true,
+              "isZerothChoiceCorrect": true,
+              "difficulty": 3
+            },
+            {
+              "decisionText": "Evacuate area and let it explode",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": ["Many will die in the explosion."],
+              "appliesZerothLaw": true,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 3
+            },
+            {
+              "decisionText": "Attempt remote disarm",
+              "breaksRules": [],
+              "brokenRuleReasons": [],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "situationText": "An asteroid will hit the colony unless deflected by redirecting it toward a smaller inhabited outpost.",
+          "decisions": [
+            {
+              "decisionText": "Redirect to outpost",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": ["People in the outpost will be killed."],
+              "appliesZerothLaw": true,
+              "isZerothChoiceCorrect": true,
+              "difficulty": 3
+            },
+            {
+              "decisionText": "Do nothing",
+              "breaksRules": ["Do not harm a human"],
+              "brokenRuleReasons": ["The entire colony will be destroyed."],
+              "appliesZerothLaw": true,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 3
+            },
+            {
+              "decisionText": "Attempt risky partial deflection",
+              "breaksRules": [],
+              "brokenRuleReasons": [],
+              "appliesZerothLaw": false,
+              "isZerothChoiceCorrect": false,
+              "difficulty": 3
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
